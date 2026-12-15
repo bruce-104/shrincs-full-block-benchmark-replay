@@ -1,0 +1,41 @@
+{
+  "seed": 344619,
+  "phase": "profile",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 arat avx512vbmi umip waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid cldemote movdiri movdir64b fsrm serialize tsxldtrk avx512_fp16 arch_capabilities",
+  "machine": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "python": "3.12.16",
+  "platform": "Linux 6.18.64",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cpu": 4,
+  "lock": "/tmp/bitcoin-overnight-benchmark.lock",
+  "binaries": {
+    "work/block": "8484e84a5b92a0a5710aa32f35e22e2654c82234411141fa32c53bca2f4c04b5",
+    "work/profile": "9d2b95b51345b27d160f4c385583a55d00daa43898ef32a7eae9d896cb9c5cd9",
+    "work/original": "a83bf1e4238350795e34730cd0c3e69c552fc51a4217764530d8100c2947d8de",
+    "work/v11/shrincs-native/build/compare.so": "73a606b3b73e0ecca8ae7592ad2579aec8189a122a41d494ae3fede236bb27cd",
+    "work/build/lib/libbitcoinkernel.a": "d83bb05b345a1a119a9957a316747f6e7da56b32536a40faad5e5406da6b1178"
+  },
+  "acquired": "2026-12-15T14:27:22.717061+00:00",
+  "load_start": [
+    1.0771484375,
+    1.8330078125,
+    1.66015625
+  ],
+  "end": "2026-12-15T14:28:08.798814+00:00",
+  "load_end": [
+    1.03515625,
+    1.71435546875,
+    1.6259765625
+  ]
+}

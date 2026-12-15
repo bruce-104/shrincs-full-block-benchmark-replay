@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "scope": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446/19",
+  "question": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446/18",
+  "repo": "shrincsnet/bitcoin-dev",
+  "branch": "26-12-08-p2mr-shrincs-p521",
+  "commit": "52785a92f5cbfa7af4be66354b151d7717b0b38f",
+  "archive_sha256": "259ee4bb8fc962e56e1cec31246092601672bd77b25005708136d8d8dea48808",
+  "base_core_v32_1": "f0de87f040621468b956f01f526a43a010310501",
+  "commits_ahead": 25,
+  "prototype_draft": "4a01ad55578d83931ffa4b29f6a8931691725a12",
+  "verifier": "bruce-104/shrincs-p2mr-benchmark",
+  "tag": "v.1.1",
+  "tag_commit": "4e2e81034aaaf4aa2a1ee89b1e1b93e8e9a90304",
+  "release": "https://github.com/bruce-104/shrincs-p2mr-benchmark/releases/download/v.1.1/SHRINCS-native-verifier.zip",
+  "release_sha256": "3df560dbf318e139c4338c34a4183f1569717e997187281970313ef0cef69808",
+  "ref": "aba7b302fbd97059a52f06c3feb2acde9d3f56e0",
+  "secp": "6e2c8bc4ecdc6e71dbe7a368f360d8d453ce435d",
+  "core_sha": "f0de87f040621468b956f01f526a43a010310501",
+  "boost_deb": "https://deb.debian.org/debian/pool/main/b/boost1.83/libboost1.83-dev_1.83.0-4.2_amd64.deb",
+  "boost_sha256": "1f11fc6fb2ffe9378a0f0ebc8f2fd9223fb958b4a40bb9381c67a8857d947ca3",
+  "core_archive": "https://codeload.github.com/shrincsnet/bitcoin-dev/tar.gz/52785a92f5cbfa7af4be66354b151d7717b0b38f"
+}
